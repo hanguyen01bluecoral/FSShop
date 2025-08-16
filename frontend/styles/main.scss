@@ -1,0 +1,32 @@
+// Fonts
+@import url(./fonts.scss);
+// Variables
+:root {}
+@import url(./reset.scss);
+@import url(./vendors/bootstrap-container.scss);
+// @import url(./snippets/swipper.scss);
+@import url(./component/header.scss);
+@import url(./component/base.scss);
+@import url(./component/banner.scss);
+@import url(./component/link.scss);
+@import url(./component/button.scss);
+@import url(./component/modal.scss);
+@import url(./component/popup.scss);
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  // padding-top: 58px;
+  * {
+    box-sizing: border-box;
+  }
+  @media screen and (min-width: 992px) {
+    // padding-top: 80px;
+  }
+}
+button,
+a {
+  cursor: pointer;
+}

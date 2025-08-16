@@ -1,0 +1,16 @@
+/* Gutenberg editor */
+.editor-visual-editor {
+	font-family: Arial, sans-serif;
+	padding: 0 15px;
+}
+.editor-visual-editor .wp-block {
+	line-height: 1.5em;
+	margin: 0 auto;
+	max-width: 750px;
+}
+.editor-visual-editor .wp-block + .wp-block {
+	margin-top: 1.5em;
+}
+.editor-visual-editor .wp-block-post-title {
+	margin-bottom: 2em;
+}

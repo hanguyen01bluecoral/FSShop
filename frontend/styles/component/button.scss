@@ -1,0 +1,155 @@
+.btn {
+  &-primary {
+    transition: all 0.2s;
+    &:hover {
+      border: 1px solid#3449B7;
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0.20) 100%), #3449B7;
+    }
+  }
+
+  &-light {
+    &:hover{
+      border: 1px solid #3449B7;
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.10) 100%), #FFF;
+    }
+  }
+  &-btngg {
+    &:hover {
+      border: 1px solid #D8D8D8;
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0.20) 100%), #FFFFFF;
+    }
+  }
+}
+
+.input-group {
+  position: relative;
+
+  input {
+    width: 100%;
+    padding: 12px 40px 12px 10px;
+    font-size: 16px;
+    border: 1px solid #CBCBCB;
+    outline: none;
+    transition: border-color 0.3s;
+    &.error {
+      border-color: #C3363E;
+    }
+
+    &:focus {
+      border-color: #3449B7;
+    }
+
+    &:focus + label,
+    &:valid + label {
+      top: 0px;
+      left: 8px;
+      font-size: 12px;
+      color: #3449B7;
+      background-color: #ffffff;
+      padding-left: 4px;
+      padding-right: 4px;
+
+      &.error {
+        color: #C3363E;
+      }
+    }
+  }
+
+  label {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.3s ease all;
+    &.error {
+      color: #C3363E;
+    }
+  }
+}
+
+.error-message {
+  color: #C3363E;
+  font-size: 11px;
+  margin-top: 4px;
+  font-weight: 400;
+  display: none;
+}
+.icon-error.error-visible {
+  display: block;
+}
+.icon-error {
+}
+
+.icon-error.error-visible {
+  display: block;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  .eye {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #808080;
+    position: relative;
+    cursor: pointer;
+
+    &:checked {
+      background-color: #ffffff;
+      border-color: #3449B7;
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: 1px;
+        left: 5px;
+        width: 5px;
+        height: 9px;
+        border: 1px solid #3449B7;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  label {
+    margin-left: 8px;
+    font-size: 14px;
+    color: #808080;
+    cursor: pointer;
+    line-height: 20px;
+    font-weight: 500;
+  }
+}
+
+
+.loading {
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

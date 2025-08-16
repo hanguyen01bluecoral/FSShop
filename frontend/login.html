@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"
+    />
+
+    <meta name="description" content="" />
+
+    <meta property="og:title" content="" />
+    <meta property="og:type" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tingle/0.8.4/tingle.min.css" integrity="sha512-j5NOES5oZiza0awDPWoDCbU50obvmJUQobyAqYzhsXFxaXaxkcxB2WhnRcZa5wRGNyborruWuJaeg9J508HfQg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./styles/main.scss">
+
+    <title>Login</title>
+  </head>
+
+  <body>
+    <!-- <include src="partials/header.html"></include> -->
+    <!-- <include src="partials/modal.html"></include> -->
+
+    <section class="layout-login ">
+        <div class="login-content">
+          <div class="modal">
+            <div id="login-form" class="login-form">
+              <div class="modal-header">
+                <h3 class="modal-header__title">New Password</h3>
+              </div>
+
+              <div class="modal-content">
+                <div class="login-header">
+                  <p class="login-header_title">enter your new password</p>
+                  <div class="infomation1">
+                    <div class="flex flex-row gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10 1.875C10 1.875 11.6526 1.875 13.1628 2.51376C13.1628 2.51376 14.621 3.13053 15.7452 4.25476C15.7452 4.25476 16.8695 5.37899 17.4862 6.83719C17.4862 6.83719 18.125 8.34739 18.125 10C18.125 10 18.125 11.6526 17.4862 13.1628C17.4862 13.1628 16.8695 14.621 15.7452 15.7452C15.7452 15.7452 14.621 16.8695 13.1628 17.4862C13.1628 17.4862 11.6526 18.125 10 18.125C10 18.125 8.34739 18.125 6.83719 17.4862C6.83719 17.4862 5.37899 16.8695 4.25476 15.7452C4.25476 15.7452 3.13053 14.621 2.51376 13.1628C2.51376 13.1628 1.875 11.6526 1.875 10C1.875 10 1.875 8.34739 2.51376 6.83719C2.51376 6.83719 3.13053 5.37899 4.25476 4.25476C4.25476 4.25476 5.37899 3.13053 6.83719 2.51376C6.83719 2.51376 8.34739 1.875 10 1.875ZM10 3.125C10 3.125 8.60087 3.125 7.32413 3.66501C7.32413 3.66501 6.09047 4.18681 5.13864 5.13864C5.13864 5.13864 4.18681 6.09047 3.66502 7.32413C3.66502 7.32413 3.125 8.60087 3.125 10C3.125 10 3.125 11.3991 3.66502 12.6759C3.66502 12.6759 4.18681 13.9095 5.13864 14.8614C5.13864 14.8614 6.09047 15.8132 7.32413 16.335C7.32413 16.335 8.60087 16.875 10 16.875C10 16.875 11.3991 16.875 12.6759 16.335C12.6759 16.335 13.9095 15.8132 14.8614 14.8614C14.8614 14.8614 15.8132 13.9095 16.335 12.6759C16.335 12.6759 16.875 11.3991 16.875 10C16.875 10 16.875 8.60087 16.335 7.32413C16.335 7.32413 15.8132 6.09047 14.8614 5.13864C14.8614 5.13864 13.9095 4.18681 12.6759 3.66501C12.6759 3.66501 11.3991 3.125 10 3.125Z" fill="#BA0000"/>
+                        <path d="M9.375 6.25V10.625C9.375 10.9702 9.65482 11.25 10 11.25C10.3452 11.25 10.625 10.9702 10.625 10.625V6.25C10.625 5.90482 10.3452 5.625 10 5.625C9.65482 5.625 9.375 5.90482 9.375 6.25Z" fill="#BA0000"/>
+                        <path d="M10.9375 13.4375C10.9375 13.9553 10.5177 14.375 10 14.375C9.48227 14.375 9.0625 13.9553 9.0625 13.4375C9.0625 12.9197 9.48227 12.5 10 12.5C10.5177 12.5 10.9375 12.9197 10.9375 13.4375Z" fill="#BA0000"/>
+                      </svg>
+                      <p class="box-info_heading">Thông tin đăng nhập không đúng</p>
+                    </div>
+                    <button class="hide-info">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="#1F2937"/>
+                        </svg>
+                    </button>
+                  </div>
+    
+                  <form action="" class="validate-form">
+                    <div class="relative">
+                      <div class="input-group">
+                        <input class="validate-input password" type="password" name="password" required>
+                        <label for="password">Password</label>
+                        <span class="toggle-password">
+                          <svg class="eye" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <g clip-path="url(#clip0_667_6155)">
+                            <path d="M10.5856 10.5869C10.2105 10.9621 9.99991 11.4708 10 12.0013C10.0001 12.5317 10.2109 13.0404 10.5861 13.4154C10.9612 13.7904 11.47 14.0011 12.0004 14.001C12.5309 14.0009 13.0395 13.7901 13.4146 13.4149" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16.681 16.673C15.2782 17.5507 13.6547 18.0109 12 18C8.4 18 5.4 16 3 12C4.272 9.88003 5.712 8.32203 7.32 7.32603M10.18 6.18003C10.779 6.05876 11.3888 5.99845 12 6.00003C15.6 6.00003 18.6 8.00003 21 12C20.334 13.11 19.621 14.067 18.862 14.87" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M3 3L21 21" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </g>
+                            <defs>
+                            <clipPath id="clip0_667_6155">
+                            <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                            </defs>
+                          </svg>
+                        </span>
+                      </div>
+                      <span class="icon-error1">
+                        <svg class="mb-[19px]" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" fill="#C3363E"/>
+                        </svg>
+                      </span>
+                      <span class="error-message">Mật khẩu không hợp lệ.</span>
+                    </div>
+    
+                    <div class="relative">
+                      <div class="input-group">
+                        <input class="validate-input password" type="password" name="password" required>
+                        <label for="password">Password</label>
+                        <span class="toggle-password">
+                          <svg class="eye" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <g clip-path="url(#clip0_667_6155)">
+                            <path d="M10.5856 10.5869C10.2105 10.9621 9.99991 11.4708 10 12.0013C10.0001 12.5317 10.2109 13.0404 10.5861 13.4154C10.9612 13.7904 11.47 14.0011 12.0004 14.001C12.5309 14.0009 13.0395 13.7901 13.4146 13.4149" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16.681 16.673C15.2782 17.5507 13.6547 18.0109 12 18C8.4 18 5.4 16 3 12C4.272 9.88003 5.712 8.32203 7.32 7.32603M10.18 6.18003C10.779 6.05876 11.3888 5.99845 12 6.00003C15.6 6.00003 18.6 8.00003 21 12C20.334 13.11 19.621 14.067 18.862 14.87" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M3 3L21 21" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </g>
+                            <defs>
+                            <clipPath id="clip0_667_6155">
+                            <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                            </defs>
+                          </svg>
+                          <svg class="eye-hiden hidden" xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                            <g clip-path="url(#clip0_759_16680)">
+                            <path d="M10.5 12C10.5 12.5304 10.7107 13.0391 11.0858 13.4142C11.4609 13.7893 11.9696 14 12.5 14C13.0304 14 13.5391 13.7893 13.9142 13.4142C14.2893 13.0391 14.5 12.5304 14.5 12C14.5 11.4696 14.2893 10.9609 13.9142 10.5858C13.5391 10.2107 13.0304 10 12.5 10C11.9696 10 11.4609 10.2107 11.0858 10.5858C10.7107 10.9609 10.5 11.4696 10.5 12Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21.5 12C19.1 16 16.1 18 12.5 18C8.9 18 5.9 16 3.5 12C5.9 8 8.9 6 12.5 6C16.1 6 19.1 8 21.5 12Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </g>
+                            <defs>
+                            <clipPath id="clip0_759_16680">
+                            <rect width="24" height="24" fill="white" transform="translate(0.5)"/>
+                            </clipPath>
+                            </defs>
+                          </svg>
+                        </span>
+                      </div>
+                      <span class="icon-error1">
+                        <svg class="mb-[19px]" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" fill="#C3363E"/>
+                        </svg>
+                      </span>
+                      <span class="error-message">Mật khẩu không hợp lệ.</span>
+                    </div>
+
+                    <a href="#" type="submit" class="signInBtn">
+                      Change password
+                    </a>
+                  </form>
+                </div>
+              </div>
+    
+              <div class="or">
+                <div class="or-line"></div>
+                <p class="or-text">OR</p>
+              </div>
+    
+              <a href="#" type="submit" class="button-gg btn btn-btngg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_667_9333)">
+                  <path d="M23.7663 12.2765C23.7663 11.4608 23.7001 10.6406 23.559 9.83813H12.2402V14.4591H18.722C18.453 15.9495 17.5888 17.2679 16.3233 18.1056V21.104H20.1903C22.4611 19.014 23.7663 15.9274 23.7663 12.2765Z" fill="#4285F4"/>
+                  <path d="M12.2401 24.0008C15.4766 24.0008 18.2059 22.9382 20.1945 21.1039L16.3276 18.1055C15.2517 18.8375 13.8627 19.252 12.2445 19.252C9.11388 19.252 6.45946 17.1399 5.50705 14.3003H1.5166V17.3912C3.55371 21.4434 7.7029 24.0008 12.2401 24.0008Z" fill="#34A853"/>
+                  <path d="M5.50277 14.3002C5.00011 12.8099 5.00011 11.196 5.50277 9.70569V6.61475H1.51674C-0.185266 10.0055 -0.185266 14.0004 1.51674 17.3912L5.50277 14.3002Z" fill="#FBBC04"/>
+                  <path d="M12.2401 4.74966C13.9509 4.7232 15.6044 5.36697 16.8434 6.54867L20.2695 3.12262C18.1001 1.0855 15.2208 -0.034466 12.2401 0.000808666C7.7029 0.000808666 3.55371 2.55822 1.5166 6.61481L5.50264 9.70575C6.45064 6.86173 9.10947 4.74966 12.2401 4.74966Z" fill="#EA4335"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_667_9333">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <p>Sign in with Google</p>
+              </a>
+    
+              <a href="#" type="submit" class="button-fb btn btn-btngg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                  <g clip-path="url(#clip0_667_9115)">
+                  <path d="M24.5 12C24.5 5.37258 19.1274 0 12.5 0C5.87258 0 0.5 5.37258 0.5 12C0.5 17.9895 4.8882 22.954 10.625 23.8542V15.4688H7.57812V12H10.625V9.35625C10.625 6.34875 12.4166 4.6875 15.1576 4.6875C16.4701 4.6875 17.8438 4.92188 17.8438 4.92188V7.875H16.3306C14.84 7.875 14.375 8.80008 14.375 9.75V12H17.7031L17.1711 15.4688H14.375V23.8542C20.1118 22.954 24.5 17.9895 24.5 12Z" fill="#1877F2"/>
+                  <path d="M17.1711 15.4688L17.7031 12H14.375V9.75C14.375 8.80102 14.84 7.875 16.3306 7.875H17.8438V4.92188C17.8438 4.92188 16.4705 4.6875 15.1576 4.6875C12.4166 4.6875 10.625 6.34875 10.625 9.35625V12H7.57812V15.4688H10.625V23.8542C11.8674 24.0486 13.1326 24.0486 14.375 23.8542V15.4688H17.1711Z" fill="white"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_667_9115">
+                  <rect width="24" height="24" fill="white" transform="translate(0.5)"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <p>Sign up with Facebook</p>
+              </a>
+    
+              <h6 class="layout-login_footer">Don’t have an account? <a href="#" class="layout-login_footer1" id="sign-up-link">Sign up</a></h6>
+            </div>
+          </div>
+        </div>
+        <div class="bg-black bg-opacity-20"></div>
+    </section>
+
+    <section class="component-label">
+      <div class="infomation1 hidden w-full h-[48px] bg-[#F9E8E6] shadow-black-04 mt-[32px] flex justify-between items-center px-4">
+        <div class="flex flex-row gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M10 1.875C10 1.875 11.6526 1.875 13.1628 2.51376C13.1628 2.51376 14.621 3.13053 15.7452 4.25476C15.7452 4.25476 16.8695 5.37899 17.4862 6.83719C17.4862 6.83719 18.125 8.34739 18.125 10C18.125 10 18.125 11.6526 17.4862 13.1628C17.4862 13.1628 16.8695 14.621 15.7452 15.7452C15.7452 15.7452 14.621 16.8695 13.1628 17.4862C13.1628 17.4862 11.6526 18.125 10 18.125C10 18.125 8.34739 18.125 6.83719 17.4862C6.83719 17.4862 5.37899 16.8695 4.25476 15.7452C4.25476 15.7452 3.13053 14.621 2.51376 13.1628C2.51376 13.1628 1.875 11.6526 1.875 10C1.875 10 1.875 8.34739 2.51376 6.83719C2.51376 6.83719 3.13053 5.37899 4.25476 4.25476C4.25476 4.25476 5.37899 3.13053 6.83719 2.51376C6.83719 2.51376 8.34739 1.875 10 1.875ZM10 3.125C10 3.125 8.60087 3.125 7.32413 3.66501C7.32413 3.66501 6.09047 4.18681 5.13864 5.13864C5.13864 5.13864 4.18681 6.09047 3.66502 7.32413C3.66502 7.32413 3.125 8.60087 3.125 10C3.125 10 3.125 11.3991 3.66502 12.6759C3.66502 12.6759 4.18681 13.9095 5.13864 14.8614C5.13864 14.8614 6.09047 15.8132 7.32413 16.335C7.32413 16.335 8.60087 16.875 10 16.875C10 16.875 11.3991 16.875 12.6759 16.335C12.6759 16.335 13.9095 15.8132 14.8614 14.8614C14.8614 14.8614 15.8132 13.9095 16.335 12.6759C16.335 12.6759 16.875 11.3991 16.875 10C16.875 10 16.875 8.60087 16.335 7.32413C16.335 7.32413 15.8132 6.09047 14.8614 5.13864C14.8614 5.13864 13.9095 4.18681 12.6759 3.66501C12.6759 3.66501 11.3991 3.125 10 3.125Z" fill="#BA0000"/>
+            <path d="M9.375 6.25V10.625C9.375 10.9702 9.65482 11.25 10 11.25C10.3452 11.25 10.625 10.9702 10.625 10.625V6.25C10.625 5.90482 10.3452 5.625 10 5.625C9.65482 5.625 9.375 5.90482 9.375 6.25Z" fill="#BA0000"/>
+            <path d="M10.9375 13.4375C10.9375 13.9553 10.5177 14.375 10 14.375C9.48227 14.375 9.0625 13.9553 9.0625 13.4375C9.0625 12.9197 9.48227 12.5 10 12.5C10.5177 12.5 10.9375 12.9197 10.9375 13.4375Z" fill="#BA0000"/>
+          </svg>
+          <p class="text-xs text-[#BA0000] font-normal leading-5">OTP Code không đúng</p>
+        </div>
+        <button class="hide-info">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="#1F2937"/>
+            </svg>
+        </button>
+      </div>
+
+      <div class="infomation1 hidden w-full h-[48px] bg-[#E3EDFB] shadow-black-04 mt-[32px] flex justify-between items-center px-4">
+        <div class="flex flex-row gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M3.10936 7.16397V4.03897C3.10936 3.69379 2.82954 3.41397 2.48436 3.41397C2.13918 3.41397 1.85936 3.69379 1.85936 4.03897V7.78897C1.85936 8.13415 2.13918 8.41397 2.48436 8.41397H6.23436C6.57954 8.41397 6.85936 8.13415 6.85936 7.78897C6.85936 7.44379 6.57954 7.16397 6.23436 7.16397H3.10936Z" fill="#2858AE"/>
+            <path d="M4.69932 4.69804L2.04307 7.34647C1.92569 7.46351 1.8596 7.62238 1.85936 7.78814L1.85936 7.78897C1.85936 7.79868 1.85959 7.80847 1.86004 7.81817C1.86727 7.97338 1.93206 8.12032 2.04177 8.23035C2.15903 8.34796 2.31828 8.41397 2.48436 8.41397C2.49484 8.41397 2.50531 8.4138 2.51578 8.41327C2.67016 8.4055 2.81619 8.3408 2.92565 8.23166L5.5819 5.58322C6.46105 4.70279 7.6091 4.22676 7.6091 4.22676C8.75715 3.75073 9.99998 3.75073 9.99998 3.75073C11.2428 3.75073 12.3909 4.22676 12.3909 4.22676C13.5389 4.70279 14.4171 5.58225 14.4171 5.58225C14.5343 5.69965 14.6934 5.76563 14.8594 5.76563C14.87 5.76563 14.8806 5.76536 14.8912 5.76481C15.0456 5.75693 15.1916 5.69211 15.301 5.58289C15.4184 5.46566 15.4844 5.30655 15.4844 5.14063C15.4844 5.12999 15.4841 5.11936 15.4835 5.10874C15.4757 4.95437 15.4108 4.80839 15.3016 4.69901C14.2476 3.64344 12.8696 3.07209 12.8696 3.07209C11.4917 2.50073 9.99998 2.50073 9.99998 2.50073C8.50828 2.50073 7.13032 3.07209 7.13032 3.07209C5.75238 3.64344 4.69932 4.69804 4.69932 4.69804Z" fill="#2858AE"/>
+            <path d="M16.8906 12.836V15.961C16.8906 16.3061 17.1705 16.586 17.5156 16.586C17.8608 16.586 18.1406 16.3061 18.1406 15.961V12.211C18.1406 11.8658 17.8608 11.586 17.5156 11.586H13.7656C13.4205 11.586 13.1406 11.8658 13.1406 12.211C13.1406 12.5561 13.4205 12.836 13.7656 12.836H16.8906Z" fill="#2858AE"/>
+            <path d="M17.9576 12.6529C18.0748 12.5357 18.1406 12.3767 18.1406 12.211C18.1406 12.0455 18.075 11.8868 17.9582 11.7697L17.9576 11.769C17.8406 11.652 17.682 11.5862 17.5165 11.586L17.5156 11.586C17.3502 11.586 17.1915 11.6516 17.0743 11.7684L14.4181 14.4168C13.5389 15.2972 12.3909 15.7733 12.3909 15.7733C11.2428 16.2493 9.99998 16.2493 9.99998 16.2493C8.75715 16.2493 7.6091 15.7733 7.6091 15.7733C6.46105 15.2972 5.58287 14.4178 5.58287 14.4178C5.46575 14.3005 5.30683 14.2345 5.14107 14.2344C5.13121 14.2344 5.12089 14.2346 5.11104 14.2351C4.95584 14.2425 4.80894 14.3074 4.69899 14.4171C4.58158 14.5344 4.51561 14.6935 4.51561 14.8594C4.51561 14.87 4.51588 14.8807 4.51642 14.8913C4.52431 15.0457 4.58912 15.1916 4.69835 15.301C5.75238 16.3566 7.13032 16.9279 7.13032 16.9279C8.50828 17.4993 9.99998 17.4993 9.99998 17.4993C11.4917 17.4993 12.8696 16.9279 12.8696 16.9279C14.2476 16.3566 15.3006 15.302 15.3006 15.302L17.9576 12.6529Z" fill="#2858AE"/>
+          </svg>
+          <p class="text-xs text-[#2858AE] font-normal leading-5">Snackbar supporting text</p>
+        </div>
+        <button class="hide-info">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="#1F2937"/>
+            </svg>
+        </button>
+      </div>
+
+      <div class="infomation1 hidden w-full h-[48px] bg-[#E6F7E3] shadow-black-04 mt-[32px] flex justify-between items-center px-4">
+        <div class="flex flex-row gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M7.5 13.475L4.025 9.99999L2.84167 11.175L7.5 15.8333L17.5 5.83333L16.325 4.65833L7.5 13.475Z" fill="#468833"/>
+          </svg>
+          <p class="text-xs text-[#468833] font-normal leading-5">Lưu thông tin thành công</p>
+        </div>
+        <button class="hide-info">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="#1F2937"/>
+            </svg>
+        </button>
+      </div>
+
+      <div class="infomation1 hidden w-full h-[48px] bg-[#FFE5CA] shadow-black-04 mt-[32px] flex justify-between items-center px-4">
+        <div class="flex flex-row gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M10 1.875C10 1.875 11.6526 1.875 13.1628 2.51376C13.1628 2.51376 14.621 3.13053 15.7452 4.25476C15.7452 4.25476 16.8695 5.37899 17.4862 6.83719C17.4862 6.83719 18.125 8.34739 18.125 10C18.125 10 18.125 11.6526 17.4862 13.1628C17.4862 13.1628 16.8695 14.621 15.7452 15.7452C15.7452 15.7452 14.621 16.8695 13.1628 17.4862C13.1628 17.4862 11.6526 18.125 10 18.125C10 18.125 8.34739 18.125 6.83719 17.4862C6.83719 17.4862 5.37899 16.8695 4.25476 15.7452C4.25476 15.7452 3.13053 14.621 2.51376 13.1628C2.51376 13.1628 1.875 11.6526 1.875 10C1.875 10 1.875 8.34739 2.51376 6.83719C2.51376 6.83719 3.13053 5.37899 4.25476 4.25476C4.25476 4.25476 5.37899 3.13053 6.83719 2.51376C6.83719 2.51376 8.34739 1.875 10 1.875ZM10 3.125C10 3.125 8.60087 3.125 7.32413 3.66501C7.32413 3.66501 6.09047 4.18681 5.13864 5.13864C5.13864 5.13864 4.18681 6.09047 3.66502 7.32413C3.66502 7.32413 3.125 8.60087 3.125 10C3.125 10 3.125 11.3991 3.66502 12.6759C3.66502 12.6759 4.18681 13.9095 5.13864 14.8614C5.13864 14.8614 6.09047 15.8132 7.32413 16.335C7.32413 16.335 8.60087 16.875 10 16.875C10 16.875 11.3991 16.875 12.6759 16.335C12.6759 16.335 13.9095 15.8132 14.8614 14.8614C14.8614 14.8614 15.8132 13.9095 16.335 12.6759C16.335 12.6759 16.875 11.3991 16.875 10C16.875 10 16.875 8.60087 16.335 7.32413C16.335 7.32413 15.8132 6.09047 14.8614 5.13864C14.8614 5.13864 13.9095 4.18681 12.6759 3.66501C12.6759 3.66501 11.3991 3.125 10 3.125Z" fill="#FF8000"/>
+            <path d="M9.375 6.25V10.625C9.375 10.9702 9.65482 11.25 10 11.25C10.3452 11.25 10.625 10.9702 10.625 10.625V6.25C10.625 5.90482 10.3452 5.625 10 5.625C9.65482 5.625 9.375 5.90482 9.375 6.25Z" fill="#FF8000"/>
+            <path d="M10.9375 13.4375C10.9375 13.9553 10.5177 14.375 10 14.375C9.48227 14.375 9.0625 13.9553 9.0625 13.4375C9.0625 12.9197 9.48227 12.5 10 12.5C10.5177 12.5 10.9375 12.9197 10.9375 13.4375Z" fill="#FF8000"/>
+          </svg>
+          <p class="text-xs text-[#FF8000] font-normal leading-5">Snackbar supporting text</p>
+        </div>
+        <button class="hide-info">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="#1F2937"/>
+            </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- <include src="partials/footer.html"></include> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tingle/0.8.4/tingle.js" integrity="sha512-nsQH9RD40r4g0C32+8AvcOqHtpotZ+7AI3LpKPbfTXgYWHhwbJ+20ATTkbUz+kO3ZeruAiaubTq97pD6sWSRbA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="module" src="./scripts/main.js"></script>
+    <script>
+     document.addEventListener('click', function(event) {
+      if (event.target.closest('.hide-info')) {
+        const infomationDiv = event.target.closest('.infomation1');
+        if (infomationDiv) {
+          infomationDiv.style.display = 'none';
+        }
+      }
+    });
+    </script>
+  </body>
+</html>

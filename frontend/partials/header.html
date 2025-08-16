@@ -1,0 +1,1547 @@
+<header class="header">
+  <div class="container header__container">
+    <div class="header__logo">
+      <img class="header__logo-img" src="../public/images/logo.png" alt="">
+      <h1 class="header__logo-title">STORE</h1>
+    </div>
+
+    <div class="search-bar">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <g clip-path="url(#clip0_624_11915)">
+        <path d="M3 10C3 10.9193 3.18106 11.8295 3.53284 12.6788C3.88463 13.5281 4.40024 14.2997 5.05025 14.9497C5.70026 15.5998 6.47194 16.1154 7.32122 16.4672C8.1705 16.8189 9.08075 17 10 17C10.9193 17 11.8295 16.8189 12.6788 16.4672C13.5281 16.1154 14.2997 15.5998 14.9497 14.9497C15.5998 14.2997 16.1154 13.5281 16.4672 12.6788C16.8189 11.8295 17 10.9193 17 10C17 9.08075 16.8189 8.1705 16.4672 7.32122C16.1154 6.47194 15.5998 5.70026 14.9497 5.05025C14.2997 4.40024 13.5281 3.88463 12.6788 3.53284C11.8295 3.18106 10.9193 3 10 3C9.08075 3 8.1705 3.18106 7.32122 3.53284C6.47194 3.88463 5.70026 4.40024 5.05025 5.05025C4.40024 5.70026 3.88463 6.47194 3.53284 7.32122C3.18106 8.1705 3 9.08075 3 10Z" stroke="#808080" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M21 21L15 15" stroke="#808080" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_624_11915">
+        <rect width="24" height="24" fill="white"/>
+        </clipPath>
+        </defs>
+      </svg>
+      <div class="search-bar__input-container">
+        <input type="text" placeholder="Search for an item..." class="search-bar__input" data-search-input>
+        <div class="search-bar__results hidden" data-search-results>
+          <div class="search-bar__results-items">
+            <div class="search-bar__result-item">
+              <p class="search-bar__result-item-category">Catelory</p>
+              <p class="search-bar__result-item-title">iPhone</p>
+            </div>
+            <div class="search-bar__result-item">
+              <p class="search-bar__result-item-category">Catelory</p>
+              <p class="search-bar__result-item-title">iPhone 1</p>
+            </div>
+            <div class="search-bar__result-item">
+              <p class="search-bar__result-item-category">Catelory</p>
+              <p class="search-bar__result-item-title">iPhone 2</p>
+            </div>
+          </div>
+
+          <div class="search-bar__result-product">
+            <img class="search-bar__result-product-img" src="../public/images/img-search.png" alt="">
+            <p class="search-bar__result-product-title"> <span class="font-semibold">iPhone</span> 14 Pro Max</p>
+            <p class="search-bar__result-product-price">24.000.000đ</p>
+          </div>
+
+          <div class="search-bar__result-product">
+            <img class="search-bar__result-product-img" src="../public/images/img-search.png" alt="">
+            <p class="search-bar__result-product-title"> <span class="font-semibold">iPhone</span> 14 Pro Max</p>
+            <p class="search-bar__result-product-price">24.000.000đ</p>
+          </div>
+
+          <div class="search-bar__result-product">
+            <img class="search-bar__result-product-img" src="../public/images/img-search.png" alt="">
+            <p class="search-bar__result-product-title"> <span class="font-semibold">iPhone</span> 14 Pro Max</p>
+            <p class="search-bar__result-product-price">24.000.000đ</p>
+          </div>
+        </div>
+      </div>
+      <div class="overlay hidden"></div>
+      <svg class="block md:hidden search-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <g clip-path="url(#clip0_551_92570)">
+        <path d="M18 6L6 18" stroke="#2D2D2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6 6L18 18" stroke="#2D2D2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_551_92570">
+        <rect width="24" height="24" fill="white"/>
+        </clipPath>
+        </defs>
+      </svg>
+    </div>
+
+    <div class="box-login">
+      <button class="js-tingle-modal-1" id="login-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 13C14.7614 13 17 10.7614 17 8C17 5.23858 14.7614 3 12 3C9.23858 3 7 5.23858 7 8C7 10.7614 9.23858 13 12 13Z" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 21C20 16.5817 16.4183 13 12 13C7.58173 13 4 16.5817 4 21" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+  
+      <div id="menu-logout" class="logout-menu hidden">
+       <div class="box-logout">
+        <a href="#" class="link-profile">Address</a>
+        <a href="#" class="link-profile">Profile</a>
+        <a href="#" class="link-profile">Order History</a>
+        <a href="#" class="link-profile">Address</a>
+        <a href="#" class="link-profile red">
+          <span>Logout</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <g clip-path="url(#clip0_551_91758)">
+            <path d="M9.33333 5.33317V3.99984C9.33333 3.64622 9.19286 3.30708 8.94281 3.05703C8.69276 2.80698 8.35362 2.6665 8 2.6665H3.33333C2.97971 2.6665 2.64057 2.80698 2.39052 3.05703C2.14048 3.30708 2 3.64622 2 3.99984V11.9998C2 12.3535 2.14048 12.6926 2.39052 12.9426C2.64057 13.1927 2.97971 13.3332 3.33333 13.3332H8C8.35362 13.3332 8.69276 13.1927 8.94281 12.9426C9.19286 12.6926 9.33333 12.3535 9.33333 11.9998V10.6665" stroke="#E20919" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4.66699 8H14.0003M14.0003 8L12.0003 6M14.0003 8L12.0003 10" stroke="#E20919" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+            <clipPath id="clip0_551_91758">
+            <rect width="16" height="16" fill="white"/>
+            </clipPath>
+            </defs>
+          </svg>
+        </a>
+       </div>
+      </div>
+    </div>
+
+    <div class="message">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <g clip-path="url(#clip0_624_11928)">
+        <path d="M8 9H16" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M8 13H14" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M18 4C18.7956 4 19.5587 4.31607 20.1213 4.87868C20.6839 5.44129 21 6.20435 21 7V15C21 15.7956 20.6839 16.5587 20.1213 17.1213C19.5587 17.6839 18.7956 18 18 18H13L8 21V18H6C5.20435 18 4.44129 17.6839 3.87868 17.1213C3.31607 16.5587 3 15.7956 3 15V7C3 6.20435 3.31607 5.44129 3.87868 4.87868C4.44129 4.31607 5.20435 4 6 4H18Z" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_624_11928">
+        <rect width="24" height="24" fill="white"/>
+        </clipPath>
+        </defs>
+      </svg>
+
+      <div class="box-message">
+        <div class="box-message-email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <g clip-path="url(#clip0_551_107093)">
+            <path d="M3 9L12 15L21 9L12 3L3 9Z" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 9V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V9" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 19L9 13" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15 13L21 19" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+            <clipPath id="clip0_551_107093">
+            <rect width="24" height="24" fill="white"/>
+            </clipPath>
+            </defs>
+          </svg>
+          <p class="box-message-title"><a href="#">cskh@gmail.com</a></p>
+        </div>
+        <div class="box-message-email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <g clip-path="url(#clip0_551_107104)">
+            <path d="M5 4H9L11 9L8.5 10.5C9.57096 12.6715 11.3285 14.429 13.5 15.5L15 13L20 15V19C20 19.5304 19.7893 20.0391 19.4142 20.4142C19.0391 20.7893 18.5304 21 18 21C14.0993 20.763 10.4202 19.1065 7.65683 16.3432C4.8935 13.5798 3.23705 9.90074 3 6C3 5.46957 3.21071 4.96086 3.58579 4.58579C3.96086 4.21071 4.46957 4 5 4Z" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15 7C15.5304 7 16.0391 7.21071 16.4142 7.58579C16.7893 7.96086 17 8.46957 17 9" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15 3C16.5913 3 18.1174 3.63214 19.2426 4.75736C20.3679 5.88258 21 7.4087 21 9" stroke="#3449B7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+            <clipPath id="clip0_551_107104">
+            <rect width="24" height="24" fill="white"/>
+            </clipPath>
+            </defs>
+          </svg>
+          <p class="box-message-title"><a href="#">Hotline : 0123456789</a></p>
+        </div>
+      </div>
+
+      <div class="overlay2"></div>
+    </div>
+
+    <div class="search">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <g clip-path="url(#clip0_624_21123)">
+        <path d="M3 10C3 10.9193 3.18106 11.8295 3.53284 12.6788C3.88463 13.5281 4.40024 14.2997 5.05025 14.9497C5.70026 15.5998 6.47194 16.1154 7.32122 16.4672C8.1705 16.8189 9.08075 17 10 17C10.9193 17 11.8295 16.8189 12.6788 16.4672C13.5281 16.1154 14.2997 15.5998 14.9497 14.9497C15.5998 14.2997 16.1154 13.5281 16.4672 12.6788C16.8189 11.8295 17 10.9193 17 10C17 9.08075 16.8189 8.1705 16.4672 7.32122C16.1154 6.47194 15.5998 5.70026 14.9497 5.05025C14.2997 4.40024 13.5281 3.88463 12.6788 3.53284C11.8295 3.18106 10.9193 3 10 3C9.08075 3 8.1705 3.18106 7.32122 3.53284C6.47194 3.88463 5.70026 4.40024 5.05025 5.05025C4.40024 5.70026 3.88463 6.47194 3.53284 7.32122C3.18106 8.1705 3 9.08075 3 10Z" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M21 21L15 15" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_624_21123">
+        <rect width="24" height="24" fill="white"/>
+        </clipPath>
+        </defs>
+      </svg>
+    </div>
+
+    <button class="card">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M20 2.5H3.535L3.5 2.2075C3.42837 1.59951 3.13615 1.03894 2.67874 0.632065C2.22133 0.225186 1.63052 0.000284828 1.01833 0L0 0V1.66667H1.01833C1.22244 1.66669 1.41945 1.74163 1.57198 1.87726C1.72451 2.0129 1.82195 2.19979 1.84583 2.4025L3.16667 13.6258C3.23829 14.2338 3.53051 14.7944 3.98793 15.2013C4.44534 15.6081 5.03614 15.8331 5.64833 15.8333H16.6667V14.1667H5.64833C5.44409 14.1666 5.24699 14.0916 5.09444 13.9558C4.94189 13.82 4.84452 13.6329 4.82083 13.43L4.71167 12.5H18.1967L20 2.5ZM16.8033 10.8333H4.51583L3.73167 4.16667H18.0058L16.8033 10.8333Z" fill="#3449B7"/>
+        <path d="M5.83341 20.0006C6.75388 20.0006 7.50008 19.2544 7.50008 18.3339C7.50008 17.4134 6.75388 16.6672 5.83341 16.6672C4.91294 16.6672 4.16675 17.4134 4.16675 18.3339C4.16675 19.2544 4.91294 20.0006 5.83341 20.0006Z" fill="#3449B7"/>
+        <path d="M14.1667 20.0006C15.0871 20.0006 15.8333 19.2544 15.8333 18.3339C15.8333 17.4134 15.0871 16.6672 14.1667 16.6672C13.2462 16.6672 12.5 17.4134 12.5 18.3339C12.5 19.2544 13.2462 20.0006 14.1667 20.0006Z" fill="#3449B7"/>
+      </svg>
+
+      <div class="card-number">
+        <p class="card-number-title">10</p>
+      </div>
+    </button>
+
+    <button class="open-menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <g clip-path="url(#clip0_624_21136)">
+        <path d="M4 6H20" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 12H20" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 18H12" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_624_21136">
+        <rect width="24" height="24" fill="white"/>
+        </clipPath>
+        </defs>
+      </svg>
+    </button>
+
+    <button class="close-menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <g clip-path="url(#clip0_894_22183)">
+        <path d="M18 6L6 18" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M6 6L18 18" stroke="#3449B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_894_22183">
+        <rect width="24" height="24" fill="white"/>
+        </clipPath>
+        </defs>
+        </svg>
+    </button>
+  </div>
+  
+  <nav class="header-menu" data-header-menu="">
+    <ul class="main-menu container">
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="menu-items" data-parent-menu="">
+        <div class="menu-link">
+          <a class="item-link" href="../category.html" title="Electronics">Electronics</a>
+          <button class="toggle" type="button" data-toggle-sub-menu="">
+            <svg class="icon-arr" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M12 6L8 10L4 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="sub-menu" data-sub-menu>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+          <li class="sub-menu-link">
+            <div class="sub-menu-items">
+              <div class="sub-menu-content">
+                <svg class="sub-menu-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <g clip-path="url(#clip0_840_21009)">
+                  <path d="M6 5C6 4.46957 6.21071 3.96086 6.58579 3.58579C6.96086 3.21071 7.46957 3 8 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H8C7.46957 21 6.96086 20.7893 6.58579 20.4142C6.21071 20.0391 6 19.5304 6 19V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M11 4H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 17V17.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_840_21009">
+                  <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+                <a href="#" title="Phin cà phê">
+                iphone
+                </a>
+              </div>
+              <button class="toggle" type="button" data-toggle-sub-menu-2="">
+                <svg class="icon-arrsub" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <g clip-path="url(#clip0_831_20967)">
+                  <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_831_20967">
+                  <rect width="16" height="16" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+              </button>
+            </div>
+            <ul class="sub-menu-2" data-sub-menu-2>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 1
+                </a>
+              </li>
+              <li class="sub-menu-2-items">
+                <a href="#" title="Phin cà phê">
+                  iphone 2
+                  </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <div class="overlay1"></div>
+    </ul>
+  </nav>
+</header>

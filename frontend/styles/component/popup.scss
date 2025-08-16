@@ -1,0 +1,30 @@
+[data-popup-content] {
+    &.w-transition {
+        transition: opacity .3s, visibility .3s;
+    }
+    
+    &.w-contact {
+        opacity: 0;
+        visibility: hidden;
+        bottom: -99999px;
+
+        &.on {
+            bottom: 0;
+            opacity: 1;
+            visibility: visible;
+
+            .wrap {
+                @media (min-width: 768px) {
+                    transform: none;
+                }
+            }
+        }
+
+        .wrap {
+            transition: transform .6s;
+            @media (min-width: 768px) {
+                transform: translate3d(0, 30px, 0);
+            }
+        }
+    }
+}

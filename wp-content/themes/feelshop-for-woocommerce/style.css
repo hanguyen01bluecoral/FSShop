@@ -1,0 +1,17 @@
+/*!
+Theme Name: Feelshop for Woocommerce
+Theme URI: http://bluecoral.vn
+Author: Blue Coral
+Author URI: http://bluecoral.vn
+Version: 1.0
+Tested up to: 7.2
+Requires PHP: 7.2
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: feelshop-for-woocommerce
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned.
+*/
+
+@import "assets/css/styles.css";
